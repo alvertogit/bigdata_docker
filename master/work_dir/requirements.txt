@@ -6,10 +6,10 @@ imbalanced-learn==0.14.2
 ipyleaflet==0.20.0
 ipywidgets==8.1.9
 joblib==1.6.0
-jupyterlab==4.6.6
+jupyterlab==4.6.7
 matplotlib==3.11.2
 numpy==2.5.5
-pandas==3.1.1
+pandas==3.1.2
 pre-commit==4.7.0
 pur==7.4.0
 pydot==4.0.1
@@ -21,6 +21,6 @@ scikit-learn==1.9.1
 seaborn==0.13.2
 Sphinx==9.1.1
 sphinx-rtd-theme==3.1.0
-tensorflow==2.21.0
+tensorflow==2.22.0
 tpot==1.1.0
 xgboost==3.4.1
